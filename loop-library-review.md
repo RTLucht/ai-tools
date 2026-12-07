@@ -110,6 +110,7 @@ The key value: no runaway agents. Every loop terminates when a measurable condit
 
 | Date | Change |
 |---|---|
+| 2026-12-07 | Sync attempted — twenty-first consecutive week blocked. signals.forwardfuture.ai is not resolvable (ENOTFOUND / DNS failure); domain cannot be reached via proxy. No new entries added. Proxy allowlist update required to resume syncs. |
 | 2026-11-30 | Sync attempted — twentieth consecutive week blocked. signals.forwardfuture.ai is not resolvable (ENOTFOUND / DNS failure); domain cannot be reached via proxy. No new entries added. Proxy allowlist update required to resume syncs. |
 | 2026-11-23 | Sync attempted — nineteenth consecutive week blocked. signals.forwardfuture.ai is not resolvable (ENOTFOUND / DNS failure); domain cannot be reached via proxy. No new entries added. Proxy allowlist update required to resume syncs. |
 | 2026-11-16 | Sync attempted — eighteenth consecutive week blocked. signals.forwardfuture.ai is not resolvable (ENOTFOUND / DNS failure); domain cannot be reached via proxy. No new entries added. Proxy allowlist update required to resume syncs. |
